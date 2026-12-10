@@ -82,11 +82,12 @@ for offer in selected:
 
 xml_body = ET.tostring(root, encoding="utf-8")
 OUTPUT.write_bytes(
-    b'<?xml version="1.0" encoding="UTF-8"?>\\n'
-    + b'<!DOCTYPE yml_catalog SYSTEM "shops.dtd">\\n'
+    b'<?xml version="1.0" encoding="UTF-8"?>\n'
+    + b'<!DOCTYPE yml_catalog SYSTEM "shops.dtd">\n'
     + xml_body
 )
 print(f"Updated {OUTPUT}: {len(selected)} offers; <=200 margin 55% / oldprice +150%; >200 margin 40% / oldprice +100%; promo price rounded up to ...9; {datetime.now(timezone.utc).isoformat()}")
+
 
 
 
